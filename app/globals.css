@@ -1,26 +1,35 @@
 @import "tailwindcss";
+@plugin "daisyui";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+
+.navbar {
+    background: #2f4480;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+.login {
+    background: #2f4480;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+.nav-items {
+    @apply flex items-center p-3 gap-5 w-full text-lg text-white transition duration-300 hover:text-orange-400 hover:bg-orange-300/20 rounded-md
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+hr {
+    @apply my-10 border-t-4 border-black
+}
+
+td, th {
+    @apply text-center
+}
+
+input {
+    @apply w-full text-black
+}
+
+label {
+    @apply my-1 font-bold
+}
+
+button {
+    @apply text-white mt-5
 }
